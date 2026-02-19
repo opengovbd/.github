@@ -34,7 +34,7 @@ This Code of Conduct applies in all project spaces — GitHub issues, pull reque
 
 ## Enforcement
 
-If you experience or witness unacceptable behaviour, please report it by emailing hello@opengovbd.org. All reports will be handled with discretion and confidentiality.
+If you experience or witness unacceptable behaviour, please report it by emailing [hello@ratul-rahman.com](mailto:hello@ratul-rahman.com) . All reports will be handled with discretion and confidentiality.
 
 Maintainers are responsible for enforcing this Code of Conduct and may remove, edit, or reject contributions that do not align with it, or temporarily or permanently ban contributors for behaviour they determine to be harmful.
 
